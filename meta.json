@@ -1,0 +1,44 @@
+{
+ "id": "w065",
+ "repo": "oyojun-guseinangyosojo",
+ "repository": "https://github.com/boku-kai/oyojun-guseinangyosojo",
+ "title": "欧陽詢・虞世南 行草帖",
+ "writer": "欧陽詢・虞世南",
+ "script": "行書・草書",
+ "era": "唐",
+ "country": "中国",
+ "license": {
+  "images": "CC0 1.0",
+  "url": "https://creativecommons.org/publicdomain/zero/1.0/deed.ja",
+  "text": "CC0 1.0 (README・JSON)"
+ },
+ "images": [
+  {
+   "file": "images/01.jpg",
+   "thumb": "thumbs/01.jpg",
+   "source": "https://commons.wikimedia.org/wiki/File:Ouyang_Xun_Qianziwen.png",
+   "original": "https://upload.wikimedia.org/wikipedia/commons/f/f3/Ouyang_Xun_Qianziwen.png",
+   "width": 759,
+   "height": 611,
+   "license": "Public domain",
+   "artist": "忍海",
+   "credit": "http://www.kurokawa-institute.or.jp/kobunkakenkyu14_m.sug.pdf",
+   "description": "『欧陽詢千字文』（安永4年・1775刊）",
+   "date": "1775"
+  },
+  {
+   "file": "images/02.jpg",
+   "thumb": "thumbs/02.jpg",
+   "source": "https://commons.wikimedia.org/wiki/File:%E6%AC%A7%E9%98%B3%E8%AF%A2%E8%A1%8C%E4%B9%A6%E3%80%8A%E5%8D%83%E5%AD%97%E6%96%87%E3%80%8B.jpg",
+   "original": "https://upload.wikimedia.org/wikipedia/commons/c/c8/%E6%AC%A7%E9%98%B3%E8%AF%A2%E8%A1%8C%E4%B9%A6%E3%80%8A%E5%8D%83%E5%AD%97%E6%96%87%E3%80%8B.jpg",
+   "width": 30000,
+   "height": 1830,
+   "license": "Public domain",
+   "artist": "Ouyang Xun",
+   "credit": "Unknown",
+   "description": "​欧阳询行书《千字文》",
+   "date": "6th or 7th century"
+  }
+ ],
+ "books": []
+}
