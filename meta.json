@@ -40,5 +40,12 @@
    "date": "6th or 7th century"
   }
  ],
- "books": []
+ "books": [],
+ "card": {
+  "file": "card.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:China_9seikyu_Laisenmei.jpg",
+  "license": "Public domain",
+  "artist": "",
+  "credit": "Wikimedia Commons"
+ }
 }
